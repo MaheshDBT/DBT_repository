@@ -1,0 +1,13 @@
+
+version: 2
+
+sources:
+  - name: warehouse_raw
+    database: WAREHOUSE_DB
+    schema: RAW
+
+    tables:
+      - name: products
+      - name: categories
+      - name: suppliers
+      - name: inventory
