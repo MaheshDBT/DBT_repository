@@ -2,13 +2,12 @@
 version: 2
 
 sources:
-  - name: raw
-    database: DBT_PRACTICE
+  - name: warehouse_raw
+    database: WAREHOUSE_DB
     schema: RAW
 
     tables:
-      - name: EMPLOYEES
-
-      - name: DEPARTMENTS
-
-      - name: EMPLOYEE_UPDATES
+      - name: products
+      - name: categories
+      - name: suppliers
+      - name: inventory
